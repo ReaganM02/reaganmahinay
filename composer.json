@@ -2,7 +2,7 @@
     "name": "personal/reaganmahinay",
     "autoload": {
         "psr-4": {
-            "Reagan\\": "src/"
+            "ReaganMahinay\\": "src/"
         }
     },
     "authors": [
