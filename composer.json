@@ -1,0 +1,15 @@
+{
+    "name": "personal/reaganmahinay",
+    "autoload": {
+        "psr-4": {
+            "Reagan\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Reagan Mahinay",
+            "email": "reaganmahinay.web@gmail.com"
+        }
+    ],
+    "require": {}
+}
